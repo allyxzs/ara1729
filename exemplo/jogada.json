@@ -1,0 +1,8 @@
+{
+  "play": "pickRoll",
+  "defense": "drop",
+  "clockSec": 14,
+  "scoreDiff": -2,
+  "shooter": "guard",
+  "spacing": "wide"
+}
